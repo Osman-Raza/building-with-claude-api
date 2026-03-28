@@ -40,3 +40,6 @@ message that contains the generated text, the usage (input + output tokens) and 
 
 ## --> Response to client
 Upon recieving a generated response the server will sned the generated text fron the previous step to the client.
+
+--- 
+
